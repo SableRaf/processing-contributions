@@ -6545,7 +6545,7 @@ contributions:
   previousVersions:
   - 0.0.1
 - id: 296
-  status: VALID
+  status: BROKEN
   dateAdded: 2025-03-24T14:56:25+0000
   type: library
   source: 
@@ -6576,6 +6576,9 @@ contributions:
   - file not found, status code 502 returned for url 
     https://github.com/vincentsijben/vjmotion-processing/releases/latest/download/VJMotion.txt,
     2026-02-22
+  - file not found, status code 404 returned for url 
+    https://github.com/vincentsijben/vjmotion-processing/releases/latest/download/VJMotion.txt,
+    2026-12-05
 - id: 297
   status: VALID
   dateAdded: 2025-05-07T17:17:37+0000
