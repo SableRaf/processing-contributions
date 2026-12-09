@@ -458,7 +458,7 @@ contributions:
 - id: 26
   source: 
     http://jorgecardoso.eu/processing/MindSetProcessing/download/MindsetProcessing.txt
-  status: BROKEN
+  status: VALID
   type: library
   name: MindSet Processing
   authors: '[Jorge C. S. Cardoso](http://jorgecardoso.eu)'
@@ -5841,7 +5841,7 @@ contributions:
     - Data
 - id: 271
   source: https://www.robertesler.com/software/Pd4P3.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Pd4P3
   authors: '[Robert Esler](https://www.robertesler.com)'
@@ -5954,6 +5954,7 @@ contributions:
   - url timeout, 2026-11-26
   - invalid file, 2026-11-28
   - url timeout, 2026-12-01
+  - url timeout, 2026-12-09
   previousVersions:
   - 0.1.1
   modes:
