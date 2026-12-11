@@ -3239,7 +3239,7 @@ contributions:
 - id: 164
   source: 
     http://jorgecardoso.eu/processing/eyetribeprocessing/download/EyeTribeProcessing.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Eye Tribe for Processing
   authors: '[Jorge C. S. Cardoso](http://jorgecardoso.eu)'
@@ -3274,6 +3274,7 @@ contributions:
   - invalid file, 2026-04-14
   - invalid file, 2026-04-16
   - invalid file, 2026-08-01
+  - invalid file, 2026-12-11
 - id: 165
   source: https://processing.org/handbook/handbook_2e.txt
   status: BROKEN
@@ -5841,7 +5842,7 @@ contributions:
     - Data
 - id: 271
   source: https://www.robertesler.com/software/Pd4P3.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Pd4P3
   authors: '[Robert Esler](https://www.robertesler.com)'
@@ -5955,6 +5956,7 @@ contributions:
   - invalid file, 2026-11-28
   - url timeout, 2026-12-01
   - url timeout, 2026-12-09
+  - url timeout, 2026-12-11
   previousVersions:
   - 0.1.1
   modes:
