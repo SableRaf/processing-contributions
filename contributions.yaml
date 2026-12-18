@@ -314,7 +314,7 @@ contributions:
 - id: 21
   source: 
     http://www.gwoptics.org/processing/gwoptics_p5lib/download/gwoptics.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: gwoptics
   authors: '[Daniel Brown and Andreas Freise](http://www.gwoptics.org/processing/gwoptics_p5lib/)'
@@ -355,6 +355,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 22
   source: ' http://fluidforms.eu/processing/fluid-forms-libs/download/FluidFormsLibs.txt '
   status: BROKEN
@@ -610,7 +611,7 @@ contributions:
     https://studioijeoma.com/processing/ijeomamotion/download/ijeomamotion.txt
 - id: 34
   source: http://www.deadpixel.ca/keystone/download/keystone.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Keystone
   authors: '[David Bouchard](http://www.deadpixel.ca)'
@@ -636,6 +637,7 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 35
   source: http://www.erase.net/projects/processing-sc/files/processing-sc.txt
   status: VALID
@@ -892,7 +894,7 @@ contributions:
     http://www.lagers.org.uk/processing3/g4p/G4P.txt, 2026-07-22
 - id: 47
   source: http://transmote.com/nest/download/Nest.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Nest
   authors: '[Eric Socolofsky](http://transmote.com/)'
@@ -921,6 +923,7 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 48
   source: ' http://kenai.com/downloads/l-system-utilities/lsystem.txt '
   status: BROKEN
@@ -1491,7 +1494,7 @@ contributions:
     http://www.lagers.org.uk/processing3/shapes3d/Shapes3D.txt, 2026-07-22
 - id: 80
   source: http://cloud.brendandawes.com/dawesometoolkit/dawesometoolkit.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Dawesome Toolkit
   authors: '[Brendan Dawes](http://www.brendandawes.com/)'
@@ -1532,6 +1535,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 81
   source: ' http://ubaa.net/shared/processing/opencv/download/opencv.txt '
   status: BROKEN
@@ -1541,7 +1545,7 @@ contributions:
     http://ubaa.net/shared/processing/opencv/download/opencv.txt%20
 - id: 82
   source: http://www.multiply.org/processing/TimedEvents.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: TimedEvents
   authors: '[Jason Gessner](http://multiply.org/)'
@@ -1582,6 +1586,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 83
   source: http://rdlester.github.com/hermes/downloads/hermes.txt
   status: BROKEN
@@ -2013,7 +2018,7 @@ contributions:
 - id: 106
   source: 
     http://www.thecloudlab.org/processing/download/ComputationalGeometry.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Computational Geometry
   authors: '[Mark Collins & Toru Hasegawa](http://thecloudlab.org)'
@@ -2054,6 +2059,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 107
   source: https://dl.dropboxusercontent.com/u/6030446/punktiert/punktiert.txt
   status: BROKEN
@@ -2269,7 +2275,7 @@ contributions:
 - id: 120
   source: 
     https://fox-gieg.com/patches/processing/libraries/SimpleOpenNI/SimpleOpenNI.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: SimpleOpenNI
   authors: '[Max Rheiner & Antonio Vega](http://code.google.com/p/simple-openni/)'
@@ -2294,6 +2300,7 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 121
   source: 
     https://github.com/codeanticode/tablet/releases/download/latest/Tablet.txt
@@ -2326,7 +2333,7 @@ contributions:
     http://galsasson.com/tweakmode/tweakmode.txt%20
 - id: 123
   source: http://igeo.jp/igeo.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: iGeo
   authors: '[Satoru Sugihara](http://atlv.org/)'
@@ -2366,6 +2373,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 124
   source: ' http://download.processing.org/pdeX.txt '
   status: BROKEN
@@ -2608,7 +2616,7 @@ contributions:
 - id: 136
   source: 
     https://fox-gieg.com/patches/processing/libraries/gifAnimation/gifAnimation.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: GifAnimation
   authors: '[Patrick Meister, Jerome Saint-Clair](http://www.extrapixel.ch)'
@@ -2635,6 +2643,7 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 137
   source: 
     https://github.com/runemadsen/HTTP-Requests-for-Processing/releases/download/latest/httprequests_processing.txt
@@ -2826,7 +2835,7 @@ contributions:
     http://www.heroicrobotics.com/software/PixelPusher.txt
 - id: 146
   source: http://boofcv.org/processing/boofcv_processing.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: BoofCV for Processing
   authors: Peter Abeles
@@ -2848,9 +2857,10 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 147
   source: http://code.compartmental.net/minim/distro/minim_for_processing.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Minim
   authors: '[Damien Di Fede](http://code.compartmental.net/) and [Anderson Mills](http://konfuzo.net/)'
@@ -2875,6 +2885,7 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 148
   source: ' https://github.com/Syphon/Processing/releases/download/latest/Syphon.txt '
   status: DEPRECATED
@@ -3701,7 +3712,7 @@ contributions:
     - Video & Vision
 - id: 185
   source: http://softlab.pt/ptmx/ptmx.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Ptmx
   authors: '[Caldas Lopes](http://softlab.pt)'
@@ -3741,6 +3752,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 186
   source: 
     https://github.com/leadedge/SpoutProcessing/releases/download/latest/spout.txt
@@ -3910,7 +3922,7 @@ contributions:
   download: http://damellis.github.io/wovns-processing-examples/WOVNS.zip
 - id: 195
   source: http://culebra.technology/culebra.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Culebra Behavior Library for Processing
   authors: '[Luis Quinones](http://complicitMatter.com)'
@@ -3951,6 +3963,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 196
   source: 
     https://github.com/jrc03c/queasycam/releases/download/latest/queasycam.txt
@@ -3999,7 +4012,7 @@ contributions:
     - Hardware
 - id: 198
   source: http://cagewebdev.com/zxing4p/zxing4p3.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Zxing For Processing (QRCode lib)
   authors: '[Rolf van Gelder](http://cagewebdev.com/)'
@@ -4040,6 +4053,7 @@ contributions:
   - url timeout, 2026-10-09
   - url timeout, 2026-10-22
   - invalid file, 2026-11-28
+  - url timeout, 2026-12-18
 - id: 199
   source: 
     https://github.com/fathominfo/processing-p5js-mode/releases/download/latest/p5jsMode.txt
@@ -4291,7 +4305,7 @@ contributions:
     - I/O
 - id: 210
   source: http://cagewebdev.com/colorharmony/colorharmony.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: ColorHarmony
   authors: '[Rolf van Gelder](http://cagewebdev.com/)'
@@ -4332,6 +4346,7 @@ contributions:
   - url timeout, 2026-10-09
   - url timeout, 2026-10-22
   - invalid file, 2026-11-28
+  - url timeout, 2026-12-18
 - id: 211
   source: https://github.com/diwi/PS3Eye/releases/download/latest/PS3Eye.txt
   status: VALID
@@ -4522,7 +4537,7 @@ contributions:
     - Hardware
 - id: 219
   source: https://teddavis.org/xyscope/download/XYscope.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: XYscope
   authors: '[Ted Davis](https://www.teddavis.org)'
@@ -4556,6 +4571,7 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 220
   source: 
     https://github.com/processing-r/Processing.R/releases/latest/download/RLangMode.txt
@@ -4970,7 +4986,7 @@ contributions:
     https://openpatch.github.io/scratch-for-java/scratch.txt
 - id: 236
   source: http://softlab.pt/VLCJVideo/VLCJVideo.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: VLCJVideo
   authors: '[Caldas Lopes](http://softlab.pt)'
@@ -5010,6 +5026,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 237
   source: http://gicentre.org/handy/handy.txt
   status: VALID
@@ -5394,7 +5411,7 @@ contributions:
   modes:
 - id: 254
   source: http://www.kramann.info/ComposingForEveryone.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: ComposingForEveryone
   authors: '[Guido Kramann](http://www.kramann.info/cfe)'
@@ -5438,6 +5455,7 @@ contributions:
   - invalid file, 2026-09-06
   - invalid file, 2026-10-09
   - invalid file, 2026-11-28
+  - invalid file, 2026-12-18
 - id: 255
   source: https://bdhont.net/LiveBrush.txt
   status: BROKEN
@@ -5842,7 +5860,7 @@ contributions:
     - Data
 - id: 271
   source: https://www.robertesler.com/software/Pd4P3.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Pd4P3
   authors: '[Robert Esler](https://www.robertesler.com)'
@@ -5957,13 +5975,14 @@ contributions:
   - url timeout, 2026-12-01
   - url timeout, 2026-12-09
   - url timeout, 2026-12-11
+  - invalid file, 2026-12-18
   previousVersions:
   - 0.1.1
   modes:
 - id: 272
   source: 
     https://fox-gieg.com/patches/processing/libraries/latkProcessing/latkProcessing.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Latk for Processing
   authors: '[Nick Fox-Gieg](https://fox-gieg.com)'
@@ -5989,6 +6008,7 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 273
   source: 
     https://github.com/processing/processing4-javafx/releases/download/latest/processing4-javafx.txt
@@ -6230,7 +6250,7 @@ contributions:
     - Math
 - id: 283
   source: https://fox-gieg.com/patches/processing/libraries/joons/joons.txt
-  status: VALID
+  status: BROKEN
   type: library
   name: Joon's Renderer
   authors: '[Joon Hyub Lee](https://sketch.kaist.ac.kr/people/joonhyublee)'
@@ -6255,6 +6275,7 @@ contributions:
   - url timeout, 2026-10-03
   - url timeout, 2026-11-19
   - url timeout, 2026-11-24
+  - url timeout, 2026-12-18
 - id: 284
   source: 
     https://github.com/jjeongin/creative-machine/releases/download/latest/creative_machine.txt
@@ -6880,8 +6901,8 @@ contributions:
     applications. This can be handled from within the Processing IDE at `Umfeld 
     > Install Dependencies`. See 
     https://codeberg.org/Umfeld/umfeld-processing-mode for more information.
-  version: '429'
-  prettyVersion: 1.5.3
+  version: '431'
+  prettyVersion: 1.5.5
   minRevision: 1295
   maxRevision: 0
   modes:
@@ -6896,9 +6917,11 @@ contributions:
   - 1.2.3
   - 1.4.0
   - 1.5.1
+  - 1.5.3
   log:
   - url timeout, 2026-07-20
   - url timeout, 2026-11-01
+  lastUpdated: '1797584244000'
 - id: 308
   status: VALID
   dateAdded: 2026-07-24T20:00:30+0000
